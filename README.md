@@ -1,2 +1,1 @@
-# Tarefinha
-Projeto de 11 tópicos sobre gráfico
+Baixa os arquivos e so rodar q está rodando perfeitamente!
